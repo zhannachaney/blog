@@ -10,10 +10,16 @@ logo: 'assets/images/logo.svg'
 author: zhanna
 categories: permaculture|urban
 ---
-<img src="/blog/assets/images/post1.jpg" alt="My Map" style="float: right; width: 45%; max-width: 380px; margin: 0.4rem 0 1.2rem 1.8rem; border-radius: 4px;" />
+<div style="display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: flex-start; margin: 2rem 0;">
+    <div style="flex: 1 1 260px;">
+        <p>Before delving into the circular economy concept, it is important to address the phenomenon of a paradigm shift first. But what exactly is a paradigm? A paradigm, derived from the Greek word meaning “pattern,” “instance,” or “example,” symbolises a fundamental transformation in the core concepts and ideas within a scientific discipline—a process often referred to as a scientific revolution.</p>
+    </div>
+    <div style="flex: 1.6 1 380px;">
+        <img src="/blog/assets/images/post1.jpg" alt="My Photo" style="width: 100%; height: auto; border-radius: 4px; display: block;" />
+    </div>
+</div>
 
 
-Before delving into the circular economy concept, it is important to address the phenomenon of a paradigm shift first. But what exactly is a paradigm? A paradigm, derived from the Greek word meaning “pattern,” “instance,” or “example,” symbolises a fundamental transformation in the core concepts and ideas within a scientific discipline—a process often referred to as a scientific revolution.
 
 Throughout history, numerous pivotal shifts have existed in human perception of the world. These metamorphoses occur when the conventional approach can no longer adequately describe reality, creating a window of opportunity for the emergence of a new concept. However, such changes rarely come without challenges. They frequently cause distress, particularly for those who have invested heavily in the prevailing doctrines and, therefore, must bear the most significant costs when change occurs.
 
