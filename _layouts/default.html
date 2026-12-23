@@ -62,7 +62,7 @@
         display: inline-block !important; /* Hugs the width of both the title and description */
         width: auto !important;
         max-width: 880px !important;
-        margin: 13rem auto 0 auto !important; /* Pushes the entire box lower on the banner */
+        margin: 16rem auto 0 auto !important; /* Pushes the entire box lower on the banner */
         padding: 1.5rem 2.25rem !important;
         background-color: rgba(15, 18, 22, 0.45) !important; /* Lighter, more transparent dark tint */
         backdrop-filter: blur(4px);
@@ -76,10 +76,12 @@
         display: block !important;
         margin: 0 auto !important;
         padding: 0 !important;
-        background: none !important; /* Removes the inner box so one single rectangle wraps both */
+        background: none !important;
         backdrop-filter: none !important;
         color: #ffffff !important;
-        letter-spacing: 0.04em !important;
+        text-align: justify !important;
+        text-align-last: center !important; /* Keeps the final line centered without awkward word gaps */
+        letter-spacing: 0.03em !important;
         line-height: 1.6 !important;
     }
 </style>
