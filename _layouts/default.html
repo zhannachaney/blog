@@ -40,6 +40,11 @@
     .post-excerpt p {
         max-width: 720px !important;
     }
+    .blog-logo img {
+        height: 80px !important; /* Increase (e.g., 100px) or decrease (e.g., 55px) as needed */
+        width: auto !important;
+        max-height: none !important;
+    }
 </style>
 </head>
 <body class="{% if paginator.page > 1 %}paged archive-template{% elsif page.class %}{{ page.class }}{% else %}home-template{% endif %} nav-closed">
