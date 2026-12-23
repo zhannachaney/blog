@@ -27,9 +27,7 @@
 
     <!-- Ghost outputs important style and meta data with this tag -->
     {% include head.html %}
-    <link rel="preconnect" href="https://googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
-<link href="https://googleapis.com" rel="stylesheet">
+ 
 <style>
     main.content,
     article.post,
@@ -73,15 +71,16 @@
         text-align: center !important;
     }
     .page-title {
-        font-family: 'Cormorant Garamond', Georgia, serif !important;
-        font-weight: 400 !important;      /* Light, minimal stroke weight */
-        font-size: 2.8rem !important;     /* Reduced from Jasper's bulky 5rem default */
-        letter-spacing: 0.08em !important;
+        font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+        font-weight: 300 !important;      /* Slimmer, lighter letter strokes than the heavy bold default */
+        font-size: 3.4rem !important;     /* Slightly larger than 2.8rem, still cleaner than Jasper's huge 5rem */
+        letter-spacing: 0.03em !important;
         margin: 0 0 0.6rem 0 !important;
     }
     .page-description {
         display: block !important;
-        font-size: 1.35rem !important;    /* Reduced from Jasper's 2rem default */
+        font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+        font-size: 1.55rem !important;    /* Slightly larger and easier to read */
         font-weight: 300 !important;
         margin: 0 auto !important;
         padding: 0 !important;
@@ -90,7 +89,7 @@
         color: #ffffff !important;
         text-align: justify !important;
         text-align-last: center !important;
-        letter-spacing: 0.03em !important;
+        letter-spacing: 0.02em !important;
         line-height: 1.6 !important;
     }
 </style>
