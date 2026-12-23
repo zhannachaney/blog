@@ -1,6 +1,6 @@
 ---
 layout: post
-cover: 'assets/images/cover1.jpg'
+cover: 'assets/images/post1.jpg'
 navigation: True
 title: Another significant Paradigm Shift. Transitioning from a Linear to a Circular Economy
 date: 2026-12-23 12:00:00
