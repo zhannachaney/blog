@@ -32,15 +32,18 @@
     main.content,
     article.post,
     .post-template .post {
-        width: 85% !important;
-        max-width: 1000px !important;
+        width: 90% !important;
+        max-width: 960px !important; /* Widens the overall post column */
         margin-left: auto !important;
         margin-right: auto !important;
     }
+    .post-content,
     .post-content p,
+    .post-content ul,
+    .post-content ol,
     .post-excerpt p {
-        max-width: 720px !important;
-        text-align: justify !important;
+        width: 100% !important;
+        max-width: 100% !important; /* Lets your text expand all the way to the right edge of the column */
     }
    .main-nav {
         text-align: center !important;
