@@ -7,14 +7,14 @@ paginate: 5
 language: 'en-uk'
 
 # Website info
-name: 'Finding The Way Home'
-description: "A beautiful narrative written with the world's most elegant publishing platform. The story begins here."
+name: 'Locus et Forma Spatial'
+description: "Core Philosophy is to harmoniously blend modern urban lifestyles with the simplicity of being, placing sustainability at the core of our efforts. We believe in embracing the present, finding beauty in the intricate order of daily life, and crafting thoughtfully designed, eco-conscious spaces that inspire mindfulness and encourage genuine presence, all while respecting the planet for a better future."
 
-short_url: 'jekyllt.github.io/jasper/'
-google_analytics: UA-69281367-1
-disqus: username
+short_url: 'zhannachaney.github.io/blog/'
+google_analytics: 
+disqus: 
 # edit baseurl to simply '/' if using as your personal page (instead of a project page)
-baseurl: /jasper/
+baseurl: "/blog"
 
 # Permalinks
 permalink: /:title
