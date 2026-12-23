@@ -14,7 +14,7 @@ categories: permaculture|urban
     <div style="flex: 1 1 260px;">
         <p>Before delving into the circular economy concept, it is important to address the phenomenon of a paradigm shift first. But what exactly is a paradigm? A paradigm, derived from the Greek word meaning “pattern,” “instance,” or “example,” symbolises a fundamental transformation in the core concepts and ideas within a scientific discipline—a process often referred to as a scientific revolution.</p>
     </div>
-    <div style="flex: 1.6 1 380px;">
+    <div style="flex: 2 1 420px;">
         <img src="/blog/assets/images/post1.jpg" alt="My Photo" style="width: 100%; height: auto; border-radius: 4px; display: block;" />
     </div>
 </div>
