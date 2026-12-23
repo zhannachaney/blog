@@ -31,6 +31,4 @@ In his book The Happy City, C. Montgomery, referring to the work of the famous a
 
 Today, there is widespread recognition—both nationally and internationally—that the traditional linear economy has reached its limits. Rather than leading to sustainable growth and prosperity, it now guides us toward a dead end. As a result, the circular economy is increasingly seen as a logical and necessary progression in human development.
 
-## Subheading 
 
-Continue writing your long-form post in plain text. Leave a blank line between paragraphs!
