@@ -6,7 +6,7 @@ title: Another significant Paradigm Shift. Transitioning from a Linear to a Circ
 date: 2026-12-23 12:00:00
 tags: 
 subclass: 
-logo: 'assets/images/ghost.png'
+logo: 'assets/images/logo.svg'
 author: zhanna
 categories: permaculture|urban
 ---
