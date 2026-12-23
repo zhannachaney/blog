@@ -62,12 +62,18 @@
         width: 90% !important;
         max-width: 900px !important;
         margin: 0 auto !important;
+        text-align: center !important;
     }
     .page-description {
-        max-width: 850px !important; /* Widens the text block so it spreads smoothly */
-        margin: 0.8rem auto 0 auto !important;
-        text-align: justify !important;
-        letter-spacing: 0.04em !important; /* Subtle spacing for an even, editorial look */
+        display: inline-block !important; /* Shrinks the dark box to fit the text size */
+        margin-top: 3.5rem !important;    /* Pushes the description lower on the cover image */
+        padding: 0.75rem 1.5rem !important;
+        background-color: rgba(15, 18, 22, 0.65) !important; /* Dark semi-transparent backdrop */
+        backdrop-filter: blur(4px);       /* Subtle frosted-glass polish */
+        border-radius: 6px !important;
+        color: #ffffff !important;
+        max-width: 850px !important;
+        letter-spacing: 0.04em !important;
         line-height: 1.6 !important;
     }
 </style>
